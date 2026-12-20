@@ -1,4 +1,6 @@
 {
-  "latest": "0.2.0",
-  "page": "https://sortitoutsi.net/content/82071/economy-manager-01-by-fm-living-game-run-your-clubs-finances-with-real-trade-offs-fm27-mod"
+  "latest": "0.3.0",
+  "page": "https://sortitoutsi.net/content/82071/economy-manager-01-by-fm-living-game-run-your-clubs-finances-with-real-trade-offs-fm27-mod",
+  "zip": "https://github.com/fgolyeri0-creator/fm-living-game-releases/releases/download/economy-v0.3.0/EconomyManager-0.3.0.zip",
+  "sha256": "57a379d864cdb4fde241a797e55e146035eaf3cbf14600e39527e9125945cc4f"
 }
