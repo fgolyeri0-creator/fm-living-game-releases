@@ -2,5 +2,9 @@
   "latest": "1.2.1",
   "page": "https://sortitoutsi.net/content/78724/facilities-manager-03-open-beta-build-maintain-and-finance-your-clubs-facilities-fm27-mod",
   "zip": "https://github.com/fgolyeri0-creator/fm-living-game-releases/releases/download/v1.2.1/FacilitiesManager-1.2.1.zip",
-  "sha256": "109bdf348a61c090164bc259a3b53fea5edf3343ef41b97515145718503563c1"
+  "sha256": "109bdf348a61c090164bc259a3b53fea5edf3343ef41b97515145718503563c1",
+  "patreon": {
+    "latest": "1.4.0",
+    "page": "https://www.patreon.com/FMLivingGame/posts/living-stadium-1-179364794"
+  }
 }
